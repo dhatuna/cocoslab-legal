@@ -11,6 +11,8 @@ permalink: /exammode/support/
 문의: [jeon.junkyu@gmail.com](mailto:jeon.junkyu@gmail.com)
 평일 기준 2영업일 이내에 답변드립니다.
 
+코코스랩(Cocoslab) · 대표 전준규 · 사업자등록번호 454-78-00093
+
 ---
 
 ## 자주 묻는 질문
