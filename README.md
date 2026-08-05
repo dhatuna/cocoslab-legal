@@ -26,7 +26,7 @@ gh repo create cocoslab-legal --public --source=. --remote=origin --push
 ```
 
 푸시 후 GitHub → Settings → Pages → Source를 **Deploy from a branch**,
-브랜치 `main` / 폴더 `/ (root)`로 지정한다. 1~2분 뒤 게시된다.
+브랜치 `main`(기본 브랜치) / 폴더 `/ (root)`로 지정한다. 1~2분 뒤 게시된다.
 
 주소: `https://<GitHub 사용자명>.github.io/cocoslab-legal/exammode/privacy/`
 
