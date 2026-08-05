@@ -18,4 +18,4 @@ CocosLab이 제공하는 앱의 이용약관과 개인정보처리방침입니�
 
 ## 문의
 
-`[문의 이메일]`
+jeon.junkyu@gmail.com
