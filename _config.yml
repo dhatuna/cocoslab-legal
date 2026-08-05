@@ -1,0 +1,10 @@
+title: CocosLab
+description: 앱 이용약관 및 개인정보처리방침
+lang: ko
+
+# 테마를 쓰지 않고 _layouts/default.html 로 직접 렌더링한다.
+# 테마 업데이트에 문서 모양이 흔들리지 않게 하기 위함이다.
+plugins: []
+
+exclude:
+  - README.md

@@ -1,0 +1,90 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1f;
+  --muted: #6e6e7a;
+  --line: #e6e6ee;
+  --accent: #5b5bf0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e0e13;
+    --fg: #f0f0f4;
+    --muted: #9a9aa6;
+    --line: #2a2a34;
+    --accent: #8b8bf7;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+               "Pretendard", "Malgun Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+nav { margin-bottom: 2rem; }
+nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+nav a:hover { color: var(--accent); }
+
+h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 0.5rem; }
+h2 { font-size: 1.2rem; margin: 2.5rem 0 0.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1rem; margin: 1.75rem 0 0.5rem; }
+
+a { color: var(--accent); }
+
+code {
+  background: color-mix(in srgb, var(--muted) 15%, transparent);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+
+blockquote {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+  color: var(--muted);
+}
+blockquote p { margin: 0.35rem 0; }
+
+/* 표는 좁은 화면에서 가로 스크롤 */
+.table-wrap, table { display: block; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+th, td { border: 1px solid var(--line); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+th { background: color-mix(in srgb, var(--muted) 10%, transparent); font-weight: 600; }
+
+ol, ul { padding-left: 1.4rem; }
+li { margin: 0.35rem 0; }
+
+footer {
+  margin-top: 4rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.app-list { list-style: none; padding: 0; }
+.app-list li {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin: 0.75rem 0;
+}
+.app-list strong { display: block; margin-bottom: 0.25rem; }
